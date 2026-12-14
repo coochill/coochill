@@ -48,6 +48,35 @@ I enjoy building software that solves practical problems, from full-stack web ap
 
 ##  Featured Projects
 
+### ERPFlow — Inventory & Business Operations Management System
+
+Full-stack inventory and business operations management system featuring inventory tracking, stock movements, supplier management, purchase requests, goods receiving, and an AI-powered assistant using Retrieval-Augmented Generation (RAG) and Model Context Protocol (MCP).
+
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-AI-purple?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP-Model_Context_Protocol-374151?style=for-the-badge)
+
+---
+
+### SchedPx — Patient Scheduling & Case Management System
+
+Full-stack patient scheduling and case management application designed for studentists. Features centralized patient records, patient-specific case management, configurable task checklists, appointment scheduling, and optional one-way Google Calendar synchronization with OAuth 2.0 authentication.
+
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Google Calendar API](https://img.shields.io/badge/Google_Calendar_API-4285F4?style=for-the-badge&logo=googlecalendar&logoColor=white)
+![OAuth 2.0](https://img.shields.io/badge/OAuth_2.0-3C3C3D?style=for-the-badge)
+
+---
+
 ###  SCB-YOLO — Multi-Class Face Accessory Detection
 
 Two-tier computer vision framework based on YOLOv12, integrating
